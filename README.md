@@ -3,6 +3,7 @@
 <!-- links:start -->
 [![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=mpq-inspect-action)
 [![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=mpq-inspect-action)
+[![Join the Discord](https://malura.de/assets/badge/discord.svg)](https://malura.de/go/discord?ref=mpq-inspect-action)
 <!-- links:end -->
 
 [![GitHub Marketplace](https://img.shields.io/badge/Marketplace-MPQ%20Inspect-2ea44f?logo=github)](https://github.com/marketplace/actions/mpq-inspect)
@@ -100,6 +101,8 @@ manual `workflow_dispatch` runs always inspect the full PR.
 
 - `report`: the generated Markdown (use it in later steps if you don't want the
   built-in comment).
+
+Bugs, questions, ideas: come to the [Discord](https://malura.de/go/discord?ref=mpq-inspect-action).
 
 ## Why `pull_request_target`?
 
